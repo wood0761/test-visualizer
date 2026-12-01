@@ -1,8 +1,12 @@
 {
   "name": "test-visualizer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "See every test in your project: what it tests, what it expects, whether it passes, and what isn't covered.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wood0761/test-visualizer.git"
+  },
   "type": "module",
   "bin": {
     "test-visualizer": "bin/test-visualizer.mjs"

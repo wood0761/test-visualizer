@@ -1,6 +1,6 @@
 # Test Visualizer
 
-Your project's code coverage on one page: what it tests, what it expects, whether it passes, and what its missing.
+Your project's code coverage on one page: what it tests, what it expects, whether it passes, and what it's missing.
 
 ```bash
 npm install --save-dev test-visualizer
