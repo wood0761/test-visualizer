@@ -1,0 +1,33 @@
+{
+  "name": "test-visualizer",
+  "version": "0.1.0",
+  "description": "See every test in your project: what it tests, what it expects, whether it passes, and what isn't covered.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "test-visualizer": "bin/test-visualizer.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "public"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node bin/test-visualizer.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "peerDependencies": {
+    "typescript": ">=5 <7"
+  },
+  "peerDependenciesMeta": {
+    "typescript": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
